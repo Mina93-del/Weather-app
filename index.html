@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/weater.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="weather-card">
+        <div class="search">
+            <input type="text" placeholder="enter city name" spellcheck="false">
+            <button>
+                <img src="./img/search.png"></button>
+        </div>
+
+        <div class="weather-content">
+            <img src="./img/clear.png" class="weat-icon">
+            <h1 class="temp">22°C</h1>
+            <h2 class="city">EGYPT</h2>
+            <div class="details">
+                <div class="precent">
+                    <img src="./img/humidity.png">
+                    <div class="hum-cont">
+                        <p class="humidity">53%</p>
+                        <p>humidity</p>
+                    </div>
+                </div>
+                <div class="precent">
+                    <img src="./img/wind.png">
+                    <div class="wind-cont">
+                        <p class="wind">5.66 km/h</p>
+                        <p>wind speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
